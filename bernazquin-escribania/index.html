@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Fiorella Bernazquín, abogada y escribana en Maldonado</title>
   <meta name="description" content="Estudio jurídico notarial en Sarandí 884, Maldonado. Escrituras, poderes, sucesiones y asesoramiento legal. Consultá tu trámite por WhatsApp: 098 738 256.">
-  <meta name="theme-color" content="#4A3D73">
+  <meta name="theme-color" content="#1E3A32">
 
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_UY">
@@ -18,7 +18,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400&family=Spline+Sans:wght@500&family=Spline+Sans+Mono:wght@400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400&family=Schibsted+Grotesk:wght@500&display=swap" rel="stylesheet">
 
   <script type="application/ld+json">
   {
@@ -47,335 +47,305 @@
 
   <style>
     :root{
-      --paper:#EDEFEA;
-      --rule:#C9CDC6;
-      --violet:#4A3D73;
-      --ink:#1D2130;
-      --muted:#4B5060;
-      --num:#666B78;
-      --m:44px;
-      --ease:cubic-bezier(0.16,1,0.3,1);
+      --tomo:#1E3A32;
+      --piedra:#ECEDE9;
+      --tinta:#171A1C;
+      --tinta-70:rgba(23,26,28,.7);
+      --filete:#C2C8C3;
+      --alterno:#E2E6E2;
+      --pad-x:20px;
+      --float-safe:72px;
     }
-    @media (min-width:768px){ :root{ --m:96px; } }
+    @media (min-width:768px){ :root{ --pad-x:48px; --float-safe:0px; } }
 
-    html{ background:var(--paper); -webkit-text-size-adjust:100%; }
+    html{ background:var(--piedra); -webkit-text-size-adjust:100%; }
     body{
-      margin:0; background:var(--paper); color:var(--ink);
-      font-family:"Atkinson Hyperlegible Next", system-ui, sans-serif;
-      font-weight:400; font-size:16px; line-height:1.6;
-      -webkit-font-smoothing:antialiased;
+      margin:0; background:var(--piedra); color:var(--tinta);
+      font-family:'IBM Plex Sans',system-ui,sans-serif; font-weight:400;
+      font-size:16px; line-height:1.6;
+      -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
     }
-    *{ border-radius:0 !important; }
-    .t{ font-family:"Spline Sans", system-ui, sans-serif; font-weight:500; }
-    .mono{ font-family:"Spline Sans Mono", ui-monospace, monospace; font-weight:400; font-variant-numeric:tabular-nums; }
-    .cifra{ font-variant-numeric:tabular-nums; white-space:nowrap; }
-    h1,h2,h3{ text-wrap:balance; margin:0; }
+    *,*::before,*::after{ border-radius:0 !important; box-shadow:none; }
 
-    a{ color:inherit; }
-    :focus-visible{ outline:2px solid var(--violet); outline-offset:3px; }
-    .on-violet :focus-visible{ outline-color:var(--paper); }
+    .t{ font-family:'Schibsted Grotesk',system-ui,sans-serif; font-weight:500; }
+    .num{ font-variant-numeric:tabular-nums; }
+    .wrap{ max-width:1120px; margin:0 auto; padding-left:var(--pad-x); padding-right:var(--pad-x); }
+    .safe{ padding-right:var(--float-safe); }
 
-    .skip{ position:absolute; left:-9999px; top:0; background:var(--violet); color:var(--paper); padding:12px 16px; z-index:100; }
-    .skip:focus{ left:8px; top:8px; }
+    .skip{ position:absolute; left:-9999px; top:0; background:var(--tomo); color:var(--piedra); padding:12px 16px; z-index:100; }
+    .skip:focus{ left:16px; top:16px; }
 
-    /* ---------- La foja ---------- */
-    .foja{ position:relative; }
-    .foja::before{
-      content:""; position:absolute; top:0; bottom:0; left:var(--m);
-      width:1px; background:var(--violet); pointer-events:none; z-index:1;
-    }
-    .row{
-      display:grid; grid-template-columns:var(--m) minmax(0,1fr);
-      align-items:baseline; border-bottom:1px solid var(--rule);
-    }
-    .mg, .row[data-mg]::before{
-      padding-right:9px; text-align:right; font-size:14px; line-height:1;
-    }
-    .mg{ color:var(--num); font-family:"Spline Sans Mono", ui-monospace, monospace; font-variant-numeric:tabular-nums; }
-    .row[data-mg]::before{
-      content:attr(data-mg); content:attr(data-mg) / "";
-      color:var(--violet); font-family:"Spline Sans", system-ui, sans-serif; font-weight:500;
-    }
-    .tx{ padding:0 20px 0 16px; min-width:0; }
-    .tx > *{ max-width:60rem; }
-    @media (min-width:768px){
-      .mg, .row[data-mg]::before{ padding-right:16px; }
-      .tx{ padding:0 48px 0 28px; }
-    }
-
-    /* Renglones rayados para texto de varias líneas */
-    .ruled{
-      --lh:28px;
-      border-bottom:0;
-      background:repeating-linear-gradient(to bottom, transparent 0, transparent calc(var(--lh) - 1px), var(--rule) calc(var(--lh) - 1px), var(--rule) var(--lh));
-      line-height:var(--lh);
-    }
-    .ruled .tx > *{ line-height:var(--lh); margin:0; }
-    @media (min-width:768px){ .ruled{ --lh:32px; } }
+    a:focus-visible,button:focus-visible{ outline:2px solid var(--tomo); outline-offset:3px; }
+    .on-tomo a:focus-visible{ outline-color:var(--piedra); }
 
     /* ---------- Hero ---------- */
-    .hero{ min-height:76svh; padding:72px 0 24px; display:flex; flex-direction:column; justify-content:flex-end; }
-    @media (min-width:768px){ .hero{ min-height:auto; padding:112px 0 104px; } }
-
-    .kicker{ font-size:14px; color:var(--muted); padding:0 0 10px; }
-    .h1row .tx{ font-size:39px; line-height:1.1; letter-spacing:-0.02em; padding-top:10px; padding-bottom:8px; }
-    .h1row[data-mg]::before{ font-size:16px; }
-    @media (min-width:768px){
-      .h1row .tx{ font-size:56px; padding-top:14px; padding-bottom:10px; }
-      .h1row[data-mg]::before{ font-size:20px; }
+    .hero{
+      min-height:76svh; display:flex; flex-direction:column; justify-content:center;
+      padding-top:72px; padding-bottom:72px;
     }
-    .bajada{ font-size:16px; }
-    @media (min-width:768px){ .bajada{ font-size:18px; } }
+    @media (min-width:768px){ .hero{ min-height:auto; padding-top:112px; padding-bottom:112px; } }
 
-    .asiento .tx{ padding-top:9px; padding-bottom:9px; font-size:16px; }
-    @media (min-width:768px){ .asiento .tx{ font-size:18px; padding-top:11px; padding-bottom:11px; } }
+    .hero-name{ font-size:20px; line-height:1.3; margin:0 0 20px; color:var(--tinta); }
 
-    .cierre .tx{ display:flex; align-items:center; gap:14px; padding-right:72px; }
-    .cierre .tx > span:first-child{ flex:none; }
-    .raya{ flex:1 1 auto; height:2px; background:var(--violet); transform-origin:left center; max-width:none !important; }
-    @media (min-width:768px){ .cierre .tx{ padding-right:0; } }
+    .sigla-block{ margin:0; max-width:880px; font-weight:500; }
+    .sigla-row{
+      display:flex; align-items:baseline; gap:12px;
+      padding:6px 0 10px;
+    }
+    .sigla-row + .sigla-row{ border-top:1px solid var(--filete); padding-top:10px; }
+    .sigla{
+      font-size:72px; line-height:1.05; letter-spacing:-0.035em; color:var(--tomo);
+      flex:0 0 auto;
+    }
+    .guia{
+      flex:1 1 32px; min-width:32px; height:1px; background:var(--filete);
+      transform-origin:left center;
+    }
+    @media (min-width:768px) and (prefers-reduced-motion:no-preference){
+      .guia{ animation:dibujar .5s cubic-bezier(0.16,1,0.3,1) backwards; animation-delay:.15s; }
+      .sigla-row + .sigla-row .guia{ animation-delay:.27s; }
+    }
+    @keyframes dibujar{ from{ transform:scaleX(0); } to{ transform:scaleX(1); } }
+    .palabra{
+      font-size:25px; line-height:1.1; letter-spacing:-0.02em; color:var(--tinta);
+      white-space:nowrap; flex:0 0 auto;
+    }
+    .cierre{
+      display:block; font-size:25px; line-height:1.1; letter-spacing:-0.02em;
+      color:var(--tinta); margin-top:14px;
+    }
+    @media (min-width:768px){
+      .sigla{ font-size:120px; }
+      .sigla-row{ gap:24px; }
+    }
+    @media (max-width:339px){
+      .sigla-row{ flex-direction:column; align-items:flex-start; gap:0; }
+      .guia{ display:none; }
+    }
+    @media (prefers-reduced-motion:reduce){
+      .guia{ animation:none; }
+    }
 
-    .cta-wrap{ padding:24px 16px 0 calc(var(--m) + 16px); }
-    @media (min-width:768px){ .cta-wrap{ padding:32px 48px 0 calc(var(--m) + 28px); } }
+    .bajada{ font-size:16px; max-width:34rem; margin:32px 0 28px; text-wrap:pretty; }
+    @media (min-width:768px){ .bajada{ font-size:20px; max-width:38rem; } }
 
     .btn{
       display:inline-flex; align-items:center; gap:10px; min-height:48px;
-      padding:12px 20px; font-family:"Spline Sans", system-ui, sans-serif; font-weight:500;
-      font-size:15px; line-height:1.2; text-decoration:none; white-space:nowrap;
-      background:var(--violet); color:var(--paper); border:1px solid var(--violet);
-      transition:transform .2s var(--ease), background-color .2s var(--ease);
+      padding:0 22px; white-space:nowrap; text-decoration:none;
+      font-family:'IBM Plex Sans',system-ui,sans-serif; font-size:15px; line-height:1;
+      transition:background-color .2s ease, color .2s ease;
     }
-    .btn:hover{ transform:translateY(-2px); background:#3D3262; }
-    .btn svg{ width:18px; height:18px; fill:currentColor; flex:none; }
-    .btn--inv{ background:var(--paper); color:var(--violet); border-color:var(--paper); }
-    .btn--inv:hover{ background:#DFE2DB; }
-    @media (min-width:768px){ .btn{ font-size:17px; padding:14px 24px; } }
+    @media (min-width:768px){ .btn{ font-size:19px; min-height:56px; padding:0 28px; } }
+    .btn svg{ width:18px; height:18px; flex:0 0 auto; fill:currentColor; }
+    .btn-tomo{ background:var(--tomo); color:var(--piedra); }
+    .btn-tomo:hover{ background:#162C26; }
+    .btn-piedra{ background:var(--piedra); color:var(--tomo); }
+    .btn-piedra:hover{ background:#F6F7F4; }
 
-    /* Entrada de renglones */
-    @keyframes renglon{ from{ opacity:0; transform:translateY(6px); } to{ opacity:1; transform:none; } }
-    @keyframes raya{ from{ transform:scaleX(0); } to{ transform:scaleX(1); } }
-    .hero .anim{ animation:renglon .45s var(--ease) both; animation-delay:calc(var(--i) * 40ms); }
-    .hero .raya{ animation:raya .5s var(--ease) both; animation-delay:calc(var(--i) * 40ms + 200ms); }
+    .dato{ font-size:14px; color:var(--tinta-70); margin:18px 0 0; }
 
-    /* ---------- Trámites ---------- */
-    .tramites{ padding:40px 0 72px; }
-    @media (min-width:768px){ .tramites{ padding:104px 0 120px; } }
-    .h2row .tx{ font-size:31px; line-height:1.1; letter-spacing:-0.02em; padding-top:10px; padding-bottom:10px; }
-    @media (min-width:768px){ .h2row .tx{ font-size:39px; padding-top:12px; padding-bottom:12px; } }
-    .intro{ font-size:16px; color:var(--muted); text-wrap:pretty; }
-    @media (min-width:768px){ .intro{ font-size:18px; } }
+    /* ---------- Secciones ---------- */
+    h2.sec{
+      font-size:31px; line-height:1.1; letter-spacing:-0.02em; color:var(--tomo);
+      margin:0; text-wrap:balance;
+    }
+    @media (min-width:768px){ h2.sec{ font-size:39px; } }
 
-    @media (max-width:767px){ .tramites .ruled .tx{ padding-right:72px; } }
-    .tramites .cierre .tx{ padding-top:14px; padding-bottom:14px; padding-right:20px; }
-    @media (min-width:768px){ .tramites .cierre .tx{ padding-top:16px; padding-bottom:16px; padding-right:48px; } }
-    .js .tramites .raya{ transform:scaleX(0); }
-    .js .tramites.is-in .raya{ animation:raya .5s var(--ease) .3s both; }
+    .tramites{ padding-top:72px; padding-bottom:72px; border-top:1px solid var(--filete); }
+    @media (min-width:768px){ .tramites{ padding-top:112px; padding-bottom:112px; } }
+    .tramites-head{ display:grid; gap:16px; margin-bottom:40px; }
+    .tramites-head p{ margin:0; max-width:34rem; }
+    @media (min-width:900px){
+      .tramites-head{ grid-template-columns:5fr 6fr; gap:48px; align-items:end; margin-bottom:56px; }
+    }
 
-    .tramite .tx > div{ display:block; }
-    .tramite h3{ font-size:20px; letter-spacing:-0.01em; }
-    .tramite p{ font-size:15px; color:var(--muted); }
+    .lista{ list-style:none; margin:0; padding:0; border-top:1px solid var(--filete); }
+    .lista li{
+      display:grid; grid-template-columns:1fr; gap:6px;
+      padding:20px 0; border-bottom:1px solid var(--filete);
+    }
+    @media (max-width:767px){ .lista li{ padding-right:72px; } .lista .cuerpo.safe{ padding-right:0; } }
     @media (min-width:768px){
-      .tramite .tx > div{ display:grid; grid-template-columns:17rem minmax(0,1fr); gap:24px; align-items:baseline; }
-      .tramite p{ font-size:17px; }
+      .lista li{ grid-template-columns:9rem 1fr; gap:24px; padding:24px 0; }
+    }
+    @media (min-width:900px){
+      .lista li{ grid-template-columns:9rem 18rem 1fr; align-items:baseline; }
+    }
+    .lista .s{ font-size:16px; line-height:1.4; color:var(--tomo); white-space:nowrap; padding-top:3px; }
+    .lista h3{ font-size:20px; line-height:1.2; letter-spacing:-0.01em; margin:0 0 4px; color:var(--tinta); text-wrap:balance; }
+    .lista p{ font-size:15px; line-height:1.55; margin:0; color:var(--tinta-70); }
+    @media (min-width:900px){
+      .lista .cuerpo{ display:contents; }
+      .lista h3{ margin:0; }
     }
 
-    /* ---------- Dónde atiende ---------- */
-    .donde{ padding:56px 0; border-top:1px solid var(--rule); }
-    .donde .wrap{ padding:0 20px 0 calc(var(--m) + 16px); }
-    @media (min-width:768px){ .donde .wrap{ padding:0 48px 0 calc(var(--m) + 28px); } }
-    .donde h2{ font-size:31px; line-height:1.1; letter-spacing:-0.02em; }
-    @media (min-width:768px){ .donde h2{ font-size:39px; } }
-    .mapa{ display:block; width:100%; height:280px; border:0; margin-top:28px; filter:grayscale(.35); background:var(--rule); }
+    .donde{ background:var(--alterno); padding-top:56px; padding-bottom:56px; }
+    .donde h2{ margin-bottom:24px; }
+    .mapa{ display:block; width:100%; height:280px; border:0; border-top:1px solid var(--filete); border-bottom:1px solid var(--filete); }
     @media (min-width:768px){ .mapa{ height:380px; } }
-    .link{ text-decoration:underline; text-underline-offset:4px; text-decoration-thickness:1px; color:var(--violet); font-family:"Spline Sans", system-ui, sans-serif; font-weight:500; display:inline-block; padding:10px 0; }
-    .link:hover{ text-decoration-thickness:2px; }
+    .donde-pie{ display:flex; flex-wrap:wrap; gap:8px 32px; align-items:baseline; margin-top:20px; }
+    .donde-pie a{ color:var(--tomo); text-decoration:underline; text-underline-offset:4px; text-decoration-thickness:1px; padding:10px 0; }
+    .donde-pie a:hover{ text-decoration-thickness:2px; }
+    .donde-pie p{ margin:0; color:var(--tinta-70); }
 
-    /* ---------- Contacto ---------- */
-    .contacto{ background:var(--violet); color:var(--paper); padding:56px 0; }
-    @media (min-width:768px){ .contacto{ padding:72px 0; } }
-    .contacto .wrap{ padding:0 20px 0 calc(var(--m) + 16px); }
-    @media (min-width:768px){ .contacto .wrap{ padding:0 48px 0 calc(var(--m) + 28px); } }
-    .contacto h2{ font-size:31px; line-height:1.1; letter-spacing:-0.02em; }
-    @media (min-width:768px){ .contacto h2{ font-size:39px; } }
-    .tel-grande{ font-size:31px; line-height:1.2; text-decoration:none; display:inline-block; padding:4px 0; }
-    .tel-grande:hover{ text-decoration:underline; text-underline-offset:6px; text-decoration-thickness:1px; }
-    @media (min-width:768px){ .tel-grande{ font-size:39px; } }
+    .contacto{ background:var(--tomo); color:var(--piedra); padding-top:48px; padding-bottom:48px; }
+    .contacto h2{ font-size:31px; line-height:1.1; letter-spacing:-0.02em; margin:0 0 8px; color:var(--piedra); }
+    .contacto p{ margin:0 0 24px; }
+    .tel{
+      display:inline-block; font-size:39px; line-height:1.05; letter-spacing:-0.02em;
+      color:var(--piedra); text-decoration:none; margin:0 0 28px; white-space:nowrap;
+    }
+    .tel:hover{ text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:6px; }
+    @media (min-width:768px){
+      .contacto h2{ font-size:39px; }
+      .tel{ font-size:56px; }
+      .contacto-grid{ display:grid; grid-template-columns:1fr auto; gap:48px; align-items:end; }
+      .contacto-grid .tel, .contacto-grid .btn{ margin:0; }
+      .contacto-acciones{ display:flex; flex-direction:column; align-items:flex-end; gap:20px; }
+    }
 
-    /* ---------- Footer ---------- */
-    footer{ padding:32px 0 104px; font-size:14px; color:var(--muted); }
-    footer .wrap{ padding:0 20px 0 calc(var(--m) + 16px); }
-    @media (min-width:768px){ footer{ padding-bottom:40px; } footer .wrap{ padding:0 48px 0 calc(var(--m) + 28px); } }
+    footer{ padding-top:32px; padding-bottom:40px; font-size:14px; color:var(--tinta-70); }
+    footer p{ margin:0; }
+    footer a{ color:inherit; text-decoration:none; }
+    footer a:hover{ text-decoration:underline; }
 
-    /* ---------- Flotante ---------- */
-    .wa-float{
+    .flotante{
       position:fixed; right:16px; bottom:16px; z-index:50;
       width:56px; height:56px; display:flex; align-items:center; justify-content:center;
-      background:var(--violet); color:var(--paper); border:1px solid #EDEFEA33;
-      transition:transform .2s var(--ease), background-color .2s var(--ease);
+      background:var(--tomo); color:var(--piedra); border:1px solid var(--piedra);
+      transition:background-color .2s ease;
     }
-    .wa-float:hover{ transform:translateY(-2px); background:#3D3262; }
-    .wa-float svg{ width:26px; height:26px; fill:currentColor; }
-    @media (min-width:768px){ .wa-float{ right:24px; bottom:24px; } }
-
-    /* Reveal suave de secciones */
-    .js .reveal{ opacity:0; transition:opacity .4s ease; }
-    .js .reveal.is-in{ opacity:1; }
-
-    @media (prefers-reduced-motion: reduce){
-      .hero .anim, .raya{ animation:none !important; }
-      .js .tramites .raya{ transform:none; }
-      .js .reveal{ opacity:1; transition:none; }
-      .btn, .wa-float{ transition:none; }
-      .btn:hover, .wa-float:hover{ transform:none; }
-    }
+    .flotante:hover{ background:#162C26; }
+    .flotante svg{ width:26px; height:26px; fill:currentColor; }
+    @media (min-width:768px){ .flotante{ right:24px; bottom:24px; } }
   </style>
 
-  <script>document.documentElement.classList.add('js');</script>
   <script src="https://cdn.tailwindcss.com"></script>
 </head>
 <body>
-  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <a href="#contenido" class="skip">Saltar al contenido</a>
 
   <main id="contenido">
-    <div class="foja">
 
-      <!-- Hero: foja de protocolo -->
-      <header class="hero" aria-labelledby="titulo">
-        <div class="tx kicker anim" style="--i:0; padding-left:calc(var(--m) + 16px);">
-          Estudio Jurídico Notarial
-        </div>
+    <section class="hero wrap" aria-labelledby="titulo">
+      <p class="hero-name t">Fiorella Bernazquín</p>
 
-        <h1 id="titulo" class="t" style="border-top:1px solid var(--rule);">
-          <span class="row h1row anim" data-mg="Dra." style="--i:1"><span class="tx">Abogada</span></span>
-          <span class="row h1row anim" data-mg="Esc." style="--i:2"><span class="tx">y escribana en Maldonado</span></span>
-        </h1>
+      <h1 id="titulo" class="sigla-block t" aria-label="Abogada y escribana en Maldonado">
+        <span class="sigla-row">
+          <span class="sigla" aria-hidden="true">Dra.</span>
+          <span class="guia" aria-hidden="true"></span>
+          <span class="palabra">Abogada</span>
+        </span>
+        <span class="sigla-row">
+          <span class="sigla" aria-hidden="true">Esc.</span>
+          <span class="guia" aria-hidden="true"></span>
+          <span class="palabra">Escribana</span>
+        </span>
+        <span class="cierre">en Maldonado</span>
+      </h1>
 
-        <div class="row ruled anim" style="--i:3">
-          <span class="mg" aria-hidden="true">3</span>
-          <div class="tx"><p class="bajada">Escrituras, poderes, sucesiones y consultas legales en un mismo estudio. Consultá tu trámite por WhatsApp.</p></div>
-        </div>
+      <p class="bajada safe">Escrituras, poderes, sucesiones y consultas legales en un mismo estudio. Consultá tu trámite por WhatsApp.</p>
 
-        <div class="row asiento anim" style="--i:4">
-          <span class="mg" aria-hidden="true">4</span>
-          <div class="tx t">Fiorella Bernazquín</div>
+      <div class="safe">
+        <a class="btn btn-tomo" href="https://wa.me/59898738256?text=Hola%2C%20quer%C3%ADa%20consultar%20por%20un%20tr%C3%A1mite" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35zM12.04 21.5h-.01a9.46 9.46 0 0 1-4.82-1.32l-.35-.21-3.58.94.96-3.49-.23-.36a9.43 9.43 0 0 1-1.45-5.03c0-5.22 4.25-9.47 9.48-9.47 2.53 0 4.91.99 6.7 2.78a9.41 9.41 0 0 1 2.77 6.7c0 5.22-4.25 9.46-9.47 9.46zm8.06-17.53A11.32 11.32 0 0 0 12.04.63C5.76.63.65 5.74.65 12.02c0 2.01.52 3.97 1.52 5.69L.55 23.6l6.04-1.58a11.37 11.37 0 0 0 5.44 1.39h.01c6.28 0 11.39-5.11 11.39-11.39 0-3.04-1.18-5.9-3.33-8.05z"/></svg>
+          Consultar por WhatsApp
+        </a>
+      </div>
+
+      <p class="dato safe">Sarandí <span class="num">884</span>, Maldonado · <span class="num">5,0</span> en Google <span style="white-space:nowrap">(<span class="num">3</span> reseñas)</span></p>
+    </section>
+
+    <section class="tramites wrap" aria-labelledby="t-tramites">
+      <div class="tramites-head">
+        <h2 id="t-tramites" class="sec t safe">Trámites que resuelve</h2>
+        <p class="safe">Como abogada y escribana, atiende en el mismo estudio la parte legal y la escritura de tu trámite.</p>
+      </div>
+
+      <ul class="lista">
+        <li>
+          <span class="s t">Esc.</span>
+          <div class="cuerpo safe">
+            <h3 class="t">Escrituras de compraventa</h3>
+            <p>Para comprar o vender una casa, un apartamento o un terreno.</p>
+          </div>
+        </li>
+        <li>
+          <span class="s t">Esc.</span>
+          <div class="cuerpo safe">
+            <h3 class="t">Poderes</h3>
+            <p>Para que otra persona firme o haga un trámite en tu nombre.</p>
+          </div>
+        </li>
+        <li>
+          <span class="s t">Esc.</span>
+          <div class="cuerpo safe">
+            <h3 class="t">Certificación de firmas</h3>
+            <p>Para firmar un documento ante escribana.</p>
+          </div>
+        </li>
+        <li>
+          <span class="s t">Dra. · Esc.</span>
+          <div class="cuerpo safe">
+            <h3 class="t">Sucesiones</h3>
+            <p>Para pasar a nombre de los herederos los bienes de un familiar.</p>
+          </div>
+        </li>
+        <li>
+          <span class="s t">Dra.</span>
+          <div class="cuerpo safe">
+            <h3 class="t">Asesoramiento legal</h3>
+            <p>Para entender tu situación y saber qué pasos seguir.</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="donde" aria-labelledby="t-donde">
+      <div class="wrap">
+        <h2 id="t-donde" class="sec t safe">Sarandí 884, Maldonado</h2>
+        <iframe class="mapa" title="Mapa: Sarandí 884, Maldonado" src="https://www.google.com/maps?q=Estudio%20Jur%C3%ADdico%20Notarial.%20Dra.%20Esc.%20Fiorella%20Bernazqu%C3%ADn%20Sarand%C3%AD%20884%2C%2020000%20Maldonado%2C%20Departamento%20de%20Maldonado%2C%20Uruguay&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <div class="donde-pie safe">
+          <a href="https://maps.google.com/?cid=13556111214914757208" target="_blank" rel="noopener">Cómo llegar</a>
+          <p>Consultá días y horarios por WhatsApp.</p>
         </div>
-        <div class="row asiento anim" style="--i:5">
-          <span class="mg" aria-hidden="true">5</span>
-          <div class="tx">Sarandí <span class="mono">884</span>, Maldonado</div>
+      </div>
+    </section>
+
+    <section class="contacto on-tomo" aria-labelledby="t-contacto">
+      <div class="wrap contacto-grid">
+        <div class="safe">
+          <h2 id="t-contacto" class="t">¿Qué trámite tenés?</h2>
+          <p>Contalo en un mensaje y coordinás la consulta.</p>
         </div>
-        <div class="row asiento cierre anim" style="--i:6">
-          <span class="mg" aria-hidden="true">6</span>
-          <div class="tx">
-            <span><span class="cifra">5,0</span> en Google · 3 reseñas</span>
-            <span class="raya" style="--i:6" aria-hidden="true"></span>
+        <div class="contacto-acciones">
+          <a class="tel t num" href="tel:+59898738256" aria-label="Llamar al 098 738 256">098 738 256</a>
+          <div>
+            <a class="btn btn-piedra" href="https://wa.me/59898738256?text=Hola%2C%20quer%C3%ADa%20consultar%20por%20un%20tr%C3%A1mite" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35zM12.04 21.5h-.01a9.46 9.46 0 0 1-4.82-1.32l-.35-.21-3.58.94.96-3.49-.23-.36a9.43 9.43 0 0 1-1.45-5.03c0-5.22 4.25-9.47 9.48-9.47 2.53 0 4.91.99 6.7 2.78a9.41 9.41 0 0 1 2.77 6.7c0 5.22-4.25 9.46-9.47 9.46zm8.06-17.53A11.32 11.32 0 0 0 12.04.63C5.76.63.65 5.74.65 12.02c0 2.01.52 3.97 1.52 5.69L.55 23.6l6.04-1.58a11.37 11.37 0 0 0 5.44 1.39h.01c6.28 0 11.39-5.11 11.39-11.39 0-3.04-1.18-5.9-3.33-8.05z"/></svg>
+              Consultar por WhatsApp
+            </a>
           </div>
         </div>
-
-        <div class="cta-wrap anim" style="--i:7">
-          <a class="btn" href="https://wa.me/59898738256?text=Hola%2C%20quer%C3%ADa%20consultar%20por%20un%20tr%C3%A1mite" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.79-1.47-1.76-1.65-2.05-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.06 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.48.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.75-.72 2-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35M12.04 21.5h-.01a9.4 9.4 0 0 1-4.8-1.31l-.34-.2-3.57.93.95-3.48-.22-.36a9.43 9.43 0 0 1-1.44-5.02c0-5.2 4.24-9.44 9.45-9.44 2.52 0 4.89.99 6.67 2.77a9.38 9.38 0 0 1 2.76 6.68c0 5.2-4.24 9.43-9.45 9.43m8.04-17.47A11.3 11.3 0 0 0 12.04.7C5.77.7.67 5.8.67 12.06c0 2 .52 3.96 1.52 5.68L.57 23.7l6.1-1.6a11.35 11.35 0 0 0 5.37 1.37h.01c6.26 0 11.36-5.1 11.37-11.36 0-3.04-1.18-5.9-3.33-8.04"/></svg>
-            Consultar por WhatsApp
-          </a>
-        </div>
-      </header>
-
-      <!-- Trámites -->
-      <section class="tramites reveal" aria-labelledby="tramites-titulo">
-        <div class="row h2row" style="border-top:1px solid var(--rule);">
-          <span class="mg" aria-hidden="true">7</span>
-          <h2 id="tramites-titulo" class="tx t">Trámites que resuelve</h2>
-        </div>
-        <div class="row ruled">
-          <span class="mg" aria-hidden="true">8</span>
-          <div class="tx"><p class="intro">Como abogada y escribana, atiende en el mismo estudio la parte legal y la escritura de tu trámite. Lo notarial y lo jurídico en un solo lugar: no tenés que ir a dos.</p></div>
-        </div>
-
-        <ul role="list" style="list-style:none; margin:0; padding:0;">
-          <li class="row ruled tramite">
-            <span class="mg" aria-hidden="true">9</span>
-            <div class="tx"><div><h3 class="t">Escrituras de compraventa</h3><p>Para comprar o vender una casa, un apartamento o un terreno.</p></div></div>
-          </li>
-          <li class="row ruled tramite">
-            <span class="mg" aria-hidden="true">10</span>
-            <div class="tx"><div><h3 class="t">Poderes</h3><p>Para que otra persona firme o haga un trámite en tu nombre.</p></div></div>
-          </li>
-          <li class="row ruled tramite">
-            <span class="mg" aria-hidden="true">11</span>
-            <div class="tx"><div><h3 class="t">Sucesiones</h3><p>Para pasar a nombre de los herederos los bienes de un familiar.</p></div></div>
-          </li>
-          <li class="row ruled tramite">
-            <span class="mg" aria-hidden="true">12</span>
-            <div class="tx"><div><h3 class="t">Certificación de firmas</h3><p>Para firmar un documento ante escribana.</p></div></div>
-          </li>
-          <li class="row ruled tramite">
-            <span class="mg" aria-hidden="true">13</span>
-            <div class="tx"><div><h3 class="t">Asesoramiento legal</h3><p>Para entender tu situación y saber qué pasos seguir.</p></div></div>
-          </li>
-        </ul>
-        <div class="row cierre" aria-hidden="true">
-          <span class="mg">14</span>
-          <div class="tx"><span class="raya"></span></div>
-        </div>
-      </section>
-    </div>
-
-    <!-- Dónde atiende -->
-    <section class="donde reveal" aria-labelledby="donde-titulo">
-      <div class="wrap">
-        <h2 id="donde-titulo" class="t">Sarandí <span class="mono">884</span>, Maldonado</h2>
-        <p style="margin:12px 0 0; color:var(--muted);">Consultá días y horarios por WhatsApp.</p>
-        <a class="link" href="https://maps.google.com/?cid=13556111214914757208" target="_blank" rel="noopener">Cómo llegar</a>
-      </div>
-      <iframe class="mapa"
-        title="Mapa: Estudio Jurídico Notarial en Sarandí 884, Maldonado"
-        src="https://www.google.com/maps?q=Estudio%20Jur%C3%ADdico%20Notarial.%20Dra.%20Esc.%20Fiorella%20Bernazqu%C3%ADn%20Sarand%C3%AD%20884%2C%2020000%20Maldonado%2C%20Departamento%20de%20Maldonado%2C%20Uruguay&output=embed"
-        loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-    </section>
-
-    <!-- Contacto -->
-    <section class="contacto on-violet reveal" aria-labelledby="contacto-titulo">
-      <div class="wrap">
-        <h2 id="contacto-titulo" class="t">¿Qué trámite tenés?</h2>
-        <p style="margin:12px 0 20px; max-width:34rem;">Contalo en un mensaje y coordinás la consulta.</p>
-        <a class="tel-grande mono" href="tel:+59898738256" aria-label="Llamar al 098 738 256">098 738 256</a>
-        <div style="margin-top:24px;">
-          <a class="btn btn--inv" href="https://wa.me/59898738256?text=Hola%2C%20quer%C3%ADa%20consultar%20por%20un%20tr%C3%A1mite" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.79-1.47-1.76-1.65-2.05-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.06 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.48.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.75-.72 2-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35M12.04 21.5h-.01a9.4 9.4 0 0 1-4.8-1.31l-.34-.2-3.57.93.95-3.48-.22-.36a9.43 9.43 0 0 1-1.44-5.02c0-5.2 4.24-9.44 9.45-9.44 2.52 0 4.89.99 6.67 2.77a9.38 9.38 0 0 1 2.76 6.68c0 5.2-4.24 9.43-9.45 9.43m8.04-17.47A11.3 11.3 0 0 0 12.04.7C5.77.7.67 5.8.67 12.06c0 2 .52 3.96 1.52 5.68L.57 23.7l6.1-1.6a11.35 11.35 0 0 0 5.37 1.37h.01c6.26 0 11.36-5.1 11.37-11.36 0-3.04-1.18-5.9-3.33-8.04"/></svg>
-            Consultar por WhatsApp
-          </a>
-        </div>
       </div>
     </section>
+
   </main>
 
-  <footer>
-    <div class="wrap">
-      <p style="margin:0; color:var(--ink);">Estudio Jurídico Notarial. Dra. Esc. Fiorella Bernazquín</p>
-      <p style="margin:4px 0 0;">Sarandí 884, Maldonado · <a href="tel:+59898738256" style="text-underline-offset:3px;">098 738 256</a></p>
-    </div>
+  <footer class="wrap">
+    <p class="safe">Estudio Jurídico Notarial. Dra. Esc. Fiorella Bernazquín · Sarandí <span class="num">884</span>, Maldonado · <a class="num" href="tel:+59898738256" style="white-space:nowrap">098 738 256</a></p>
   </footer>
 
-  <a class="wa-float" href="https://wa.me/59898738256?text=Hola%2C%20quer%C3%ADa%20consultar%20por%20un%20tr%C3%A1mite" target="_blank" rel="noopener" aria-label="Consultar por WhatsApp">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.79-1.47-1.76-1.65-2.05-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.06 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.48.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.75-.72 2-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35M12.04 21.5h-.01a9.4 9.4 0 0 1-4.8-1.31l-.34-.2-3.57.93.95-3.48-.22-.36a9.43 9.43 0 0 1-1.44-5.02c0-5.2 4.24-9.44 9.45-9.44 2.52 0 4.89.99 6.67 2.77a9.38 9.38 0 0 1 2.76 6.68c0 5.2-4.24 9.43-9.45 9.43m8.04-17.47A11.3 11.3 0 0 0 12.04.7C5.77.7.67 5.8.67 12.06c0 2 .52 3.96 1.52 5.68L.57 23.7l6.1-1.6a11.35 11.35 0 0 0 5.37 1.37h.01c6.26 0 11.36-5.1 11.37-11.36 0-3.04-1.18-5.9-3.33-8.04"/></svg>
+  <a class="flotante" href="https://wa.me/59898738256?text=Hola%2C%20quer%C3%ADa%20consultar%20por%20un%20tr%C3%A1mite" target="_blank" rel="noopener" aria-label="Consultar por WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35zM12.04 21.5h-.01a9.46 9.46 0 0 1-4.82-1.32l-.35-.21-3.58.94.96-3.49-.23-.36a9.43 9.43 0 0 1-1.45-5.03c0-5.22 4.25-9.47 9.48-9.47 2.53 0 4.91.99 6.7 2.78a9.41 9.41 0 0 1 2.77 6.7c0 5.22-4.25 9.46-9.47 9.46zm8.06-17.53A11.32 11.32 0 0 0 12.04.63C5.76.63.65 5.74.65 12.02c0 2.01.52 3.97 1.52 5.69L.55 23.6l6.04-1.58a11.37 11.37 0 0 0 5.44 1.39h.01c6.28 0 11.39-5.11 11.39-11.39 0-3.04-1.18-5.9-3.33-8.05z"/></svg>
   </a>
 
-  <script>
-  (function(){
-    var els=document.querySelectorAll('.reveal');
-    if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('is-in')});return;}
-    var io=new IntersectionObserver(function(entries){
-      entries.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('is-in'); io.unobserve(en.target); } });
-    },{rootMargin:'0px 0px -8% 0px'});
-    els.forEach(function(e){io.observe(e)});
-  })();
-  </script>
-
-  <script>
-  (function(){var h=location.hostname,q='?demo='+(h.endsWith('.tortolanistudio.com')?h.split('.')[0]:location.pathname.split('/')[1]);
-  fetch('/api/lugar'+q).then(function(r){return r.ok?r.json():null}).then(function(d){if(!d||!d.fotos)return;
-  document.querySelectorAll('[data-foto]').forEach(function(el){var i=el.getAttribute('data-foto'),f=d.fotos[+i];if(!f)return;
-  if(el.tagName==='IMG'){el.src=f.src;el.removeAttribute('srcset');}else{el.style.backgroundImage='url("'+f.src+'")';}
-  if(f.autor){if(el.tagName==='IMG'){el.alt=(el.alt?el.alt+'. ':'')+'Foto: '+f.autor;}else{el.setAttribute('role','img');el.setAttribute('aria-label','Foto: '+f.autor);}}});}).catch(function(){});})();
-  </script>
+<script>
+(function(){var h=location.hostname,q='?demo='+(h.endsWith('.tortolanistudio.com')?h.split('.')[0]:location.pathname.split('/')[1]);
+fetch('/api/lugar'+q).then(function(r){return r.ok?r.json():null}).then(function(d){if(!d||!d.fotos)return;
+document.querySelectorAll('[data-foto]').forEach(function(el){var i=el.getAttribute('data-foto'),f=d.fotos[+i];if(!f)return;
+if(el.tagName==='IMG'){el.src=f.src;el.removeAttribute('srcset');}else{el.style.backgroundImage='url("'+f.src+'")';}
+if(f.autor){if(el.tagName==='IMG'){el.alt=(el.alt?el.alt+'. ':'')+'Foto: '+f.autor;}else{el.setAttribute('role','img');el.setAttribute('aria-label','Foto: '+f.autor);}}});}).catch(function(){});})();
+</script>
 </body>
 </html>
