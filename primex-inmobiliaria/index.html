@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="es-UY">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Primex Inmobiliaria en Punta del Este | Ventas y alquileres</title>
+<meta name="description" content="Inmobiliaria en Punta del Este y Maldonado: ventas, alquileres, tasaciones y remates judiciales. 5,0 en Google con 66 reseñas. Escribinos por WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#F5EDEC">
+<link rel="llms.txt" href="/llms.txt">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_UY">
+<meta property="og:title" content="Primex Inmobiliaria en Punta del Este | Ventas y alquileres">
+<meta property="og:description" content="Ventas, alquileres, tasaciones y remates judiciales en Punta del Este y Maldonado. 5,0 en Google con 66 reseñas.">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "RealEstateAgent",
+  "name": "Primex",
+  "description": "Inmobiliaria en Punta del Este y Maldonado: ventas, alquileres, tasaciones y remates judiciales.",
+  "telephone": "+59899906004",
+  "email": "primexuy@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Robert Lamaison Napoli",
+    "addressLocality": "Punta del Este",
+    "addressRegion": "Maldonado",
+    "postalCode": "20100",
+    "addressCountry": "UY"
+  },
+  "areaServed": ["Punta del Este", "Maldonado"],
+  "openingHours": "Mo-Fr 13:00-17:00",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5",
+    "reviewCount": "66"
+  }
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@500&family=Wix+Madefor+Text:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --cal: #F5EDEC;
+    --estuco: #EBCFCD;
+    --carmin: #B3142C;
+    --agua: #56B4D8;
+    --ladrillo: #8C3B2E;
+    --tinta: #241B1D;
+    --sec: #6A5C5E;
+    --filete: #DDC6C4;
+    --r: 6px;
+    --t-13: 13px; --t-15: 15px; --t-16: 16px; --t-20: 20px; --t-25: 25px; --t-31: 31px; --t-39: 39px; --t-49: 49px;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--cal);
+    color: var(--tinta);
+    font-family: 'Wix Madefor Text', system-ui, sans-serif;
+    font-weight: 400;
+    font-size: var(--t-16);
+    line-height: 1.6;
+  }
+  h1, h2, h3, .titulo {
+    font-family: 'Funnel Display', 'Wix Madefor Text', system-ui, sans-serif;
+    font-weight: 500;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+    text-wrap: balance;
+    margin: 0;
+  }
+  p { margin: 0; }
+  a { color: var(--carmin); }
+  img { display: block; max-width: 100%; }
+  .tab { font-variant-numeric: tabular-nums; }
+  .wrap { width: 100%; max-width: 1120px; margin: 0 auto; padding-left: 24px; padding-right: 24px; }
+
+  :focus-visible { outline: 2px solid var(--carmin); outline-offset: 3px; }
+  .ladrillo :focus-visible { outline-color: var(--cal); }
+  .skip {
+    position: absolute; left: 12px; top: -60px; z-index: 100;
+    background: var(--tinta); color: var(--cal); padding: 10px 16px; border-radius: var(--r);
+  }
+  .skip:focus { top: 12px; }
+
+  /* Botones */
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+    min-height: 48px; padding: 12px 22px;
+    background: var(--carmin); color: var(--cal);
+    font: 500 15px/1.2 'Wix Madefor Text', system-ui, sans-serif;
+    text-decoration: none; border-radius: var(--r);
+    transition: background-color .2s ease;
+  }
+  .btn:hover { background: #96101F; }
+  .btn svg { width: 20px; height: 20px; fill: currentColor; flex: none; }
+  .btn-inv { background: var(--cal); color: var(--carmin); }
+  .btn-inv:hover { background: var(--estuco); }
+  .linkt { display: inline-flex; align-items: center; min-height: 44px; font-size: var(--t-15); color: var(--carmin); text-underline-offset: 3px; }
+
+  /* Hero */
+  .hero { padding: 56px 0 88px; min-height: 75svh; }
+  .hero-grid { display: grid; gap: 48px; align-items: center; }
+  .hero-txt { padding-right: 72px; }
+  .hero-kicker { font-size: var(--t-15); color: var(--sec); margin-bottom: 20px; }
+  .hero h1 { font-size: var(--t-39); }
+  .hero-bajada { font-size: var(--t-20); line-height: 1.45; margin-top: 20px; max-width: 30ch; }
+  .hero-acc { margin-top: 28px; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 24px; }
+
+  /* Pieza: espejo de agua */
+  .pieza { --c: 88px; width: 100%; max-width: 440px; }
+  .pieza-fila { display: flex; align-items: flex-end; gap: 24px; }
+  .cifra {
+    font-family: 'Funnel Display', system-ui, sans-serif; font-weight: 500;
+    font-size: var(--c); line-height: .8; height: .8em;
+    letter-spacing: -0.04em; color: var(--carmin); white-space: nowrap;
+  }
+  .pieza-lado { display: none; padding-bottom: 6px; font-size: var(--t-15); line-height: 1.4; }
+  .pieza-lado a, .pieza-pie a { display: inline-flex; min-height: 44px; align-items: center; }
+  .cantero { height: 14px; background: var(--estuco); }
+  .agua { position: relative; height: calc(var(--c) * .8); background: var(--agua); overflow: hidden; }
+  .reflejo {
+    position: absolute; left: 0; top: 0;
+    font-family: 'Funnel Display', system-ui, sans-serif; font-weight: 500;
+    font-size: var(--c); line-height: .8; height: .8em;
+    letter-spacing: -0.04em; white-space: nowrap;
+    color: rgba(245, 237, 236, .55);
+    transform: scaleY(-1);
+    filter: url(#onda);
+  }
+  .pieza-pie { margin-top: 14px; font-size: var(--t-15); line-height: 1.4; }
+
+  /* Secciones */
+  section { scroll-margin-top: 16px; }
+  h2 { font-size: var(--t-31); }
+  .s-que { padding: 64px 0; }
+  .filas { margin: 32px 0 0; padding: 0; list-style: none; border-top: 1px solid var(--filete); }
+  .fila { display: grid; gap: 4px 24px; padding: 20px 0; border-bottom: 1px solid var(--filete); align-items: center; }
+  .fila h3 { font-size: var(--t-20); }
+  .fila p { font-size: var(--t-15); color: var(--sec); }
+  .zona { margin-top: 24px; font-size: var(--t-15); color: var(--sec); }
+
+  .s-ofi { padding: 72px 0; background: var(--estuco); }
+  .s-ofi .linea { margin-top: 12px; font-size: var(--t-16); }
+  .galeria { margin-top: 32px; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .tile { padding: 0; margin: 0; border: 0; background: none; cursor: zoom-in; border-radius: var(--r); overflow: hidden; display: block; width: 100%; }
+  .tile img { width: 100%; height: 100%; object-fit: cover; background-color: var(--estuco); border-radius: var(--r); }
+  .tile-g { grid-column: 1 / -1; aspect-ratio: 4 / 3; }
+  .tile-g img { object-position: 50% 60%; }
+  .tile-c { aspect-ratio: 4 / 5; }
+
+  .s-prop { padding: 56px 0; }
+  .prop-grid { display: grid; gap: 28px; align-items: center; }
+  .prop-foto { aspect-ratio: 4 / 3; width: 100%; object-fit: cover; object-position: 60% 45%; border-radius: var(--r); background-color: var(--estuco); }
+  .prop-txt p { margin-top: 12px; max-width: 36ch; }
+  .prop-txt .btn { margin-top: 24px; }
+
+  .s-faq { padding: 64px 0; background: var(--cal); }
+  .faq { margin-top: 28px; border-top: 1px solid var(--filete); }
+  .faq details { border-bottom: 1px solid var(--filete); }
+  .faq summary {
+    list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 16px;
+    min-height: 56px; padding: 14px 0;
+    font-family: 'Funnel Display', system-ui, sans-serif; font-weight: 500; font-size: var(--t-20);
+    letter-spacing: -0.02em; line-height: 1.2;
+  }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::after { content: "+"; font-size: var(--t-25); line-height: 1; color: var(--carmin); flex: none; }
+  .faq details[open] summary::after { content: "\2212"; }
+  .faq details p { font-size: var(--t-15); color: var(--sec); padding: 0 0 18px; max-width: 56ch; }
+
+  .s-donde { padding: 56px 0; border-top: 1px solid var(--filete); }
+  .donde-grid { display: grid; gap: 28px; }
+  .donde-dato { margin-top: 20px; font-size: var(--t-16); }
+  .donde-dato + .donde-dato { margin-top: 12px; }
+  .estado { margin-top: 16px; font-size: var(--t-16); font-weight: 500; min-height: 1.6em; }
+  .estado-nota { font-size: var(--t-13); color: var(--sec); }
+  .donde-link { margin-top: 12px; }
+  .mapa { width: 100%; height: 280px; border: 0; border-radius: var(--r); background: var(--estuco); }
+
+  .ladrillo { background: var(--ladrillo); color: var(--cal); padding: 72px 0; }
+  .ladrillo h2 { font-size: var(--t-31); }
+  .ladrillo .btn { margin-top: 28px; }
+  .contacto-links { margin-top: 20px; display: flex; flex-wrap: wrap; gap: 0 28px; }
+  .contacto-links a { display: inline-flex; align-items: center; min-height: 44px; color: var(--cal); font-size: var(--t-16); text-underline-offset: 3px; }
+
+  footer { padding: 28px 0 112px; font-size: var(--t-13); color: var(--sec); }
+  footer a { color: var(--sec); }
+
+  /* WhatsApp flotante */
+  .flotante {
+    position: fixed; right: 20px; bottom: 20px; z-index: 50;
+    width: 56px; height: 56px; border-radius: var(--r);
+    background: var(--carmin); color: var(--cal);
+    display: flex; align-items: center; justify-content: center;
+    transition: opacity .25s ease, background-color .2s ease;
+  }
+  .flotante:hover { background: #96101F; }
+  .flotante svg { width: 28px; height: 28px; fill: currentColor; }
+  .flotante.oculto { opacity: 0; pointer-events: none; }
+
+  /* Visor */
+  dialog.visor { border: 0; padding: 0; width: 100vw; height: 100vh; height: 100dvh; max-width: none; max-height: none; background: rgba(36, 27, 29, .94); color: var(--cal); }
+  dialog.visor::backdrop { background: rgba(36, 27, 29, .94); }
+  .visor-escena { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; padding: 64px 16px; }
+  .visor-escena img { max-width: 100%; max-height: 100%; object-fit: contain; border-radius: var(--r); }
+  .visor-btn {
+    position: absolute; background: var(--cal); color: var(--tinta); border: 0; border-radius: var(--r);
+    min-width: 44px; min-height: 44px; padding: 0 16px; font: 500 15px/1 'Wix Madefor Text', system-ui, sans-serif; cursor: pointer;
+  }
+  .visor-btn:hover { background: var(--estuco); }
+  .visor-cerrar { top: 12px; right: 12px; }
+  .visor-ant, .visor-sig { top: 50%; transform: translateY(-50%); display: none; }
+  .visor-ant { left: 12px; }
+  .visor-sig { right: 12px; }
+
+  /* Entrada suave */
+  .js .rev { opacity: 0; transition: opacity .4s ease; }
+  .js .rev.ver { opacity: 1; }
+
+  @media (min-width: 768px) {
+    .wrap { padding-left: 40px; padding-right: 40px; }
+    .hero { padding: 96px 0; min-height: 0; }
+    .hero-grid { grid-template-columns: 1fr 1fr; gap: 64px; }
+    .hero-txt { padding-right: 0; }
+    .hero h1 { font-size: var(--t-49); }
+    .pieza { --c: 128px; max-width: 480px; margin-left: auto; }
+    .pieza-lado { display: block; }
+    .pieza-pie { display: none; }
+    .s-que { padding: 64px 0; }
+    .fila { grid-template-columns: 200px 1fr auto; }
+    .s-ofi { padding: 112px 0; }
+    .galeria { grid-template-columns: 1.7fr 1fr 1fr; align-items: end; gap: 16px; }
+    .tile-g { grid-column: auto; }
+    .prop-grid { grid-template-columns: 1fr 1fr; gap: 56px; }
+    .donde-grid { grid-template-columns: 1fr 1.2fr; gap: 56px; align-items: start; }
+    .mapa { height: 360px; }
+    .visor-ant, .visor-sig { display: block; }
+    .flotante { right: 28px; bottom: 28px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .js .rev { opacity: 1; transition: none; }
+  }
+</style>
+
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute">
+  <filter id="onda" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence id="turb" type="fractalNoise" baseFrequency="0.012 0.07" numOctaves="1" seed="3" result="ruido">
+      <animate id="turb-anim" attributeName="baseFrequency" dur="6s" repeatCount="indefinite"
+               values="0.012 0.07; 0.02 0.11; 0.012 0.07"/>
+    </feTurbulence>
+    <feDisplacementMap in="SourceGraphic" in2="ruido" scale="5" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</svg>
+
+<main id="contenido">
+
+  <!-- 1. Hero -->
+  <header class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-txt">
+        <p class="hero-kicker">Primex · Inmobiliaria en Punta del Este</p>
+        <h1>Vender, alquilar o tasar en Punta del Este</h1>
+        <p class="hero-bajada">Ventas, alquileres, tasaciones y remates judiciales en Punta del Este y Maldonado. Escribinos por WhatsApp.</p>
+        <div class="hero-acc">
+          <a class="btn" data-wa href="https://wa.me/59899906004?text=Hola%2C%20vi%20la%20web%20de%20Primex%20y%20quiero%20hacer%20una%20consulta." target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Escribir por WhatsApp
+          </a>
+          <a class="linkt tab" href="tel:+59899906004">o llamá al 099 906 004</a>
+        </div>
+      </div>
+
+      <div class="pieza" role="group" aria-label="Nota de Primex en Google: 5,0 con 66 reseñas">
+        <div class="pieza-fila">
+          <div class="cifra tab" aria-hidden="true">5,0</div>
+          <p class="pieza-lado"><span class="tab">en Google · 66 reseñas</span><br><a href="https://maps.google.com/?cid=12131623101601606833&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener">Ver las reseñas</a></p>
+        </div>
+        <div class="cantero"></div>
+        <div class="agua"><div class="reflejo tab" aria-hidden="true">5,0</div></div>
+        <p class="pieza-pie"><span class="tab">en Google · 66 reseñas</span><br><a href="https://maps.google.com/?cid=12131623101601606833&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener">Ver las reseñas</a></p>
+      </div>
+    </div>
+  </header>
+
+  <!-- 2. Qué hacemos -->
+  <section class="s-que rev" aria-labelledby="h-que">
+    <div class="wrap">
+      <h2 id="h-que">Qué hacemos</h2>
+      <ul class="filas">
+        <li class="fila">
+          <h3>Ventas</h3>
+          <p>Te asesoramos para vender tu propiedad en Punta del Este y Maldonado.</p>
+          <a class="linkt" href="https://wa.me/59899906004?text=Hola%2C%20quiero%20consultar%20por%20una%20venta." target="_blank" rel="noopener">Consultar</a>
+        </li>
+        <li class="fila">
+          <h3>Alquileres</h3>
+          <p>Alquileres en Punta del Este y Maldonado, para propietarios e inquilinos.</p>
+          <a class="linkt" href="https://wa.me/59899906004?text=Hola%2C%20quiero%20consultar%20por%20un%20alquiler." target="_blank" rel="noopener">Consultar</a>
+        </li>
+        <li class="fila">
+          <h3>Tasaciones</h3>
+          <p>Pedí la tasación de tu propiedad.</p>
+          <a class="linkt" href="https://wa.me/59899906004?text=Hola%2C%20quiero%20pedir%20una%20tasaci%C3%B3n." target="_blank" rel="noopener">Consultar</a>
+        </li>
+        <li class="fila">
+          <h3>Remates judiciales</h3>
+          <p>También trabajamos remates judiciales.</p>
+          <a class="linkt" href="https://wa.me/59899906004?text=Hola%2C%20quiero%20consultar%20por%20remates%20judiciales." target="_blank" rel="noopener">Consultar</a>
+        </li>
+      </ul>
+      <p class="zona">Trabajamos en Punta del Este y Maldonado.</p>
+    </div>
+  </section>
+
+  <!-- 3. La oficina -->
+  <section class="s-ofi rev" aria-labelledby="h-ofi">
+    <div class="wrap">
+      <h2 id="h-ofi">La oficina</h2>
+      <p class="linea">Oficina a la calle en Punta del Este.</p>
+      <div class="galeria">
+        <button type="button" class="tile tile-g" data-i="0" aria-label="Ampliar foto: fachada de la oficina">
+          <img data-foto="0" loading="lazy" width="1200" height="900"
+               src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='4' height='3'%3E%3Crect width='4' height='3' fill='%23EBCFCD'/%3E%3C/svg%3E"
+               alt="Fachada de la oficina de Primex, con la vidriera y el espejo de agua">
+        </button>
+        <button type="button" class="tile tile-c" data-i="1" aria-label="Ampliar foto: oficina de noche">
+          <img data-foto="3" loading="lazy" width="800" height="1000"
+               src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='4' height='5'%3E%3Crect width='4' height='5' fill='%233A2A2C'/%3E%3C/svg%3E"
+               alt="Oficina de Primex de noche, iluminada">
+        </button>
+        <button type="button" class="tile tile-c" data-i="2" aria-label="Ampliar foto: lateral de la oficina">
+          <img data-foto="4" loading="lazy" width="800" height="1000"
+               src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='4' height='5'%3E%3Crect width='4' height='5' fill='%238C3B2E'/%3E%3C/svg%3E"
+               alt="Lateral de la oficina con el cartel de servicios">
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Para propietarios -->
+  <section class="s-prop rev" aria-labelledby="h-prop">
+    <div class="wrap prop-grid">
+      <img class="prop-foto" data-foto="2" loading="lazy" width="1200" height="900"
+           src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='4' height='3'%3E%3Crect width='4' height='3' fill='%23EBCFCD'/%3E%3C/svg%3E"
+           alt="Fachada de Primex con el cartel de atención a propietarios">
+      <div class="prop-txt">
+        <h2 id="h-prop">¿Tenés una propiedad para alquiler anual?</h2>
+        <p>Estamos buscando propiedades para alquiler anual. Escribinos y la vemos.</p>
+        <a class="btn" data-wa href="https://wa.me/59899906004?text=Quiero%20dejar%20mi%20propiedad%20para%20alquiler%20anual" target="_blank" rel="noopener">Dejar mi propiedad</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Preguntas frecuentes -->
+  <section class="s-faq rev" aria-labelledby="h-faq">
+    <div class="wrap">
+      <h2 id="h-faq">Preguntas frecuentes</h2>
+      <div class="faq">
+        <details>
+          <summary>¿Hacen tasaciones?</summary>
+          <p>Sí. Escribinos por WhatsApp y coordinamos.</p>
+        </details>
+        <details>
+          <summary>¿Trabajan remates judiciales?</summary>
+          <p>Sí, está entre nuestros servicios. Consultanos por WhatsApp.</p>
+        </details>
+        <details>
+          <summary>¿Puedo dejarles mi propiedad para alquiler anual?</summary>
+          <p>Sí, estamos buscando propiedades para alquiler anual. Escribinos y la vemos.</p>
+        </details>
+        <details>
+          <summary>¿Dónde están?</summary>
+          <p>En Robert Lamaison Napoli, Punta del Este, Maldonado.</p>
+        </details>
+        <details>
+          <summary>¿Qué horario tienen?</summary>
+          <p>De lunes a viernes, de 13 a 17. Sábados y domingos cerrado.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Dónde estamos -->
+  <section class="s-donde rev" aria-labelledby="h-donde">
+    <div class="wrap donde-grid">
+      <div>
+        <h2 id="h-donde">Dónde estamos</h2>
+        <p class="donde-dato">Robert Lamaison Napoli, Punta del Este, Maldonado</p>
+        <p class="donde-dato tab">Lunes a viernes, de 13 a 17. Sábado y domingo, cerrado.</p>
+        <p class="estado tab" id="estado" aria-live="polite"></p>
+        <p class="estado-nota">Fuera de horario, escribinos por WhatsApp.</p>
+        <p class="donde-link"><a class="linkt" href="https://www.google.com/maps/dir/?api=1&amp;destination=Primex%20Robert%20Lamaison%20Napoli%2C%20Punta%20del%20Este%2C%20Maldonado%2C%20Uruguay" target="_blank" rel="noopener">Cómo llegar</a></p>
+      </div>
+      <iframe class="mapa" title="Mapa con la ubicación de Primex en Punta del Este" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+              src="https://www.google.com/maps?q=Primex%20Robert%20Lamaison%20Napoli%2C%20Punta%20del%20Este%2C%20Departamento%20de%20Maldonado%2C%20Uruguay&amp;output=embed"></iframe>
+    </div>
+  </section>
+
+  <!-- 7. Contacto -->
+  <section class="ladrillo rev" aria-labelledby="h-contacto">
+    <div class="wrap">
+      <h2 id="h-contacto">Escribinos y lo vemos</h2>
+      <a class="btn btn-inv" data-wa href="https://wa.me/59899906004?text=Hola%2C%20vi%20la%20web%20de%20Primex%20y%20quiero%20hacer%20una%20consulta." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Escribir por WhatsApp
+      </a>
+      <div class="contacto-links tab">
+        <a href="tel:+59899906004">099 906 004</a>
+        <a href="tel:+59842242247">4224 2247</a>
+        <a href="mailto:primexuy@gmail.com">primexuy@gmail.com</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap tab">
+    Primex Inmobiliaria · Robert Lamaison Napoli, Punta del Este · <a href="tel:+59899906004">099 906 004</a>
+  </div>
+</footer>
+
+<!-- WhatsApp flotante -->
+<a id="flotante" class="flotante" href="https://wa.me/59899906004?text=Hola%2C%20vi%20la%20web%20de%20Primex%20y%20quiero%20hacer%20una%20consulta." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp a Primex">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<!-- Visor de fotos -->
+<dialog class="visor" id="visor" aria-label="Fotos de la oficina">
+  <div class="visor-escena" id="visor-escena">
+    <img id="visor-img" src="" alt="">
+  </div>
+  <button type="button" class="visor-btn visor-cerrar" id="visor-cerrar">Cerrar</button>
+  <button type="button" class="visor-btn visor-ant" id="visor-ant">Anterior</button>
+  <button type="button" class="visor-btn visor-sig" id="visor-sig">Siguiente</button>
+</dialog>
+
+<script>
+(function () {
+  var doc = document.documentElement;
+  doc.classList.add('js');
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* Ondeo del reflejo: estático con prefers-reduced-motion */
+  if (reduce) {
+    var anim = document.getElementById('turb-anim');
+    if (anim) anim.parentNode.removeChild(anim);
+  }
+
+  /* Entrada suave de secciones */
+  var revs = document.querySelectorAll('.rev');
+  if ('IntersectionObserver' in window && !reduce) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('ver'); io.unobserve(e.target); } });
+    }, { threshold: 0.08 });
+    revs.forEach(function (el) { io.observe(el); });
+  } else {
+    revs.forEach(function (el) { el.classList.add('ver'); });
+  }
+
+  /* WhatsApp flotante: se oculta si hay otro botón de WhatsApp en pantalla */
+  var fl = document.getElementById('flotante');
+  var visibles = new Set();
+  if ('IntersectionObserver' in window) {
+    var io2 = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) visibles.add(e.target); else visibles.delete(e.target); });
+      fl.classList.toggle('oculto', visibles.size > 0);
+    });
+    document.querySelectorAll('[data-wa]').forEach(function (b) { io2.observe(b); });
+  }
+
+  /* Estado en vivo (America/Montevideo, lunes a viernes 13 a 17) */
+  function estado() {
+    var el = document.getElementById('estado');
+    if (!el) return;
+    var p = {};
+    try {
+      new Intl.DateTimeFormat('en-US', { timeZone: 'America/Montevideo', weekday: 'short', hour: 'numeric', minute: 'numeric', hourCycle: 'h23' })
+        .formatToParts(new Date()).forEach(function (x) { p[x.type] = x.value; });
+    } catch (err) { return; }
+    var dias = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
+    var d = dias[p.weekday];
+    var m = (parseInt(p.hour, 10) % 24) * 60 + parseInt(p.minute, 10);
+    var laboral = d >= 1 && d <= 5;
+    var t;
+    if (laboral && m >= 13 * 60 && m < 17 * 60) t = 'Abierto ahora, hasta las 17';
+    else if (laboral && m < 13 * 60) t = 'Cerrado, abre hoy a las 13';
+    else if (d >= 1 && d <= 4) t = 'Cerrado, abre mañana a las 13';
+    else t = 'Cerrado, abre el lunes a las 13';
+    el.textContent = t;
+  }
+  estado();
+  setInterval(estado, 60000);
+
+  /* Visor de fotos */
+  var dlg = document.getElementById('visor');
+  var vimg = document.getElementById('visor-img');
+  var tiles = Array.prototype.slice.call(document.querySelectorAll('.tile'));
+  var cur = 0;
+  function mostrar(i) {
+    cur = (i + tiles.length) % tiles.length;
+    var im = tiles[cur].querySelector('img');
+    vimg.src = im.currentSrc || im.src;
+    vimg.alt = im.alt;
+  }
+  function abrir(i) { mostrar(i); if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', ''); }
+  function cerrar() { if (dlg.close) dlg.close(); else dlg.removeAttribute('open'); }
+  tiles.forEach(function (t, i) { t.addEventListener('click', function () { abrir(i); }); });
+  document.getElementById('visor-cerrar').addEventListener('click', cerrar);
+  document.getElementById('visor-ant').addEventListener('click', function () { mostrar(cur - 1); });
+  document.getElementById('visor-sig').addEventListener('click', function () { mostrar(cur + 1); });
+  dlg.addEventListener('click', function (e) {
+    if (e.target === dlg || e.target.id === 'visor-escena') cerrar();
+  });
+  dlg.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowLeft') mostrar(cur - 1);
+    else if (e.key === 'ArrowRight') mostrar(cur + 1);
+  });
+  var x0 = null;
+  dlg.addEventListener('touchstart', function (e) { x0 = e.changedTouches[0].clientX; }, { passive: true });
+  dlg.addEventListener('touchend', function (e) {
+    if (x0 === null) return;
+    var dx = e.changedTouches[0].clientX - x0;
+    x0 = null;
+    if (Math.abs(dx) > 50) mostrar(cur + (dx < 0 ? 1 : -1));
+  }, { passive: true });
+})();
+</script>
+
+<script>
+(function(){var h=location.hostname,q='?demo='+(h.endsWith('.tortolanistudio.com')?h.split('.')[0]:location.pathname.split('/')[1]);
+fetch('/api/lugar'+q).then(function(r){return r.ok?r.json():null}).then(function(d){if(!d||!d.fotos)return;
+document.querySelectorAll('[data-foto]').forEach(function(el){var i=el.getAttribute('data-foto'),f=d.fotos[+i];if(!f)return;
+if(el.tagName==='IMG'){el.src=f.src;el.removeAttribute('srcset');}else{el.style.backgroundImage='url("'+f.src+'")';}
+if(f.autor){if(el.tagName==='IMG'){el.alt=(el.alt?el.alt+'. ':'')+'Foto: '+f.autor;}else{el.setAttribute('role','img');el.setAttribute('aria-label','Foto: '+f.autor);}}});}).catch(function(){});})();
+</script>
+</body>
+</html>
