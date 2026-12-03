@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="es-UY">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Inmobiliaria en Maldonado | Daniel Miraballe &amp; Asociados</title>
+<meta name="description" content="Daniel Miraballe &amp; Asociados: inmobiliaria en Florida 840, Maldonado. Venta y alquiler de apartamentos, casas, locales, terrenos y chacras. Escribinos.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_UY">
+<meta property="og:title" content="Daniel Miraballe &amp; Asociados | Venta y alquiler en Maldonado">
+<meta property="og:description" content="Apartamentos, casas, locales, terrenos y chacras, desde Florida 840.">
+<meta name="theme-color" content="#F4F3F7">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='24' fill='%232A1466'/%3E%3Crect y='24' width='32' height='8' fill='%23B51F27'/%3E%3C/svg%3E">
+<link rel="llms.txt" href="/llms.txt">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Asap:wght@400&family=Sofia+Sans+Semi+Condensed:wght@500&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "RealEstateAgent",
+  "name": "Daniel Miraballe & Asociados",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Florida 840",
+    "addressLocality": "Maldonado",
+    "addressRegion": "Maldonado",
+    "postalCode": "20000",
+    "addressCountry": "UY"
+  },
+  "telephone": ["+59899811591", "+59842225942"],
+  "email": "contacto@inmobiliariadanielmiraballe.com",
+  "openingHours": "Mo-Fr 15:00-18:00",
+  "sameAs": ["https://www.instagram.com/inmobiliaria_daniel_miraballe/"]
+}
+</script>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  :root{
+    --violeta:#2A1466; --naranja:#E87A18; --rojo:#B51F27; --rojo-hover:#931820;
+    --fondo:#F4F3F7; --alterno:#EAE8F0; --texto:#1C1730; --secundario:#57516B; --filete:#CFCBDB;
+    --titulos:'Sofia Sans Semi Condensed','Arial Narrow',sans-serif;
+    --cuerpo:'Asap',system-ui,sans-serif;
+  }
+  html{scroll-behavior:smooth}
+  body.pagina{margin:0;background:var(--fondo);color:var(--texto);font-family:var(--cuerpo);font-size:16px;line-height:1.6;font-weight:400;-webkit-font-smoothing:antialiased}
+
+  /* En celular todo texto deja 88 px libres a la derecha para el botón flotante */
+  .wrap{max-width:1120px;margin:0 auto;padding-left:20px;padding-right:88px}
+  .ancho{margin-right:-68px}
+
+  .nombre{font-family:var(--titulos);font-weight:500;font-size:20px;line-height:1.1;color:var(--violeta)}
+  .h1{font-family:var(--titulos);font-weight:500;font-size:31px;line-height:1.1;letter-spacing:-.015em;color:var(--violeta);text-wrap:balance}
+  .h2{font-family:var(--titulos);font-weight:500;font-size:31px;line-height:1.1;letter-spacing:-.015em;color:var(--violeta);text-wrap:balance}
+  .parrafo{max-width:34rem;margin-top:16px;color:var(--secundario);text-wrap:pretty}
+  .num{font-variant-numeric:tabular-nums}
+
+  .boton{display:inline-flex;align-items:center;min-height:48px;padding:12px 20px;background:var(--rojo);color:var(--fondo);font-size:15px;line-height:1.3;text-align:left;border:1px solid var(--rojo);transition:background-color .2s}
+  .boton:hover{background:var(--rojo-hover)}
+  .enlace{display:inline-flex;align-items:center;min-height:44px;color:var(--rojo);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+  .enlace:hover{text-decoration-thickness:2px}
+  .enlace-texto{color:var(--rojo);text-decoration:underline;text-underline-offset:4px}
+
+  a:focus-visible{outline:2px solid var(--violeta);outline-offset:2px}
+  .contacto a:focus-visible{outline-color:var(--fondo)}
+
+  .saltar{position:absolute;left:-9999px;top:0;background:var(--violeta);color:var(--fondo);padding:12px 20px;z-index:60}
+  .saltar:focus{left:0}
+
+  /* Hero */
+  .cabecera{padding-top:16px;padding-bottom:16px;border-bottom:1px solid var(--filete)}
+  .hero{padding-top:20px;padding-bottom:24px}
+  .hero-grid{display:grid;grid-template-columns:minmax(0,1fr);grid-template-areas:"titulo" "pieza" "accion";row-gap:20px}
+  .hero-titulo{grid-area:titulo}
+  .pieza{grid-area:pieza}
+  .hero-accion{grid-area:accion}
+
+  /* La pieza: las tres construcciones del logo como menú */
+  .casas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:4px;align-items:end}
+  .casa{position:relative;display:block;height:var(--alto);color:var(--fondo)}
+  .casa-1{--alto:184px}
+  .casa-2{--alto:224px}
+  .casa-3{--alto:160px}
+  .casa-forma{position:absolute;left:0;right:0;top:0;bottom:-4px;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;padding:10px 10px 14px;background:var(--violeta);clip-path:polygon(0 32px,50% 0,100% 32px,100% 100%,0 100%);transition:transform .2s ease}
+  .casa-rotulo{font-family:var(--titulos);font-weight:500;font-size:20px;line-height:1.1}
+  .casa-flecha{margin-top:6px;font-size:20px;line-height:1}
+  .casa:hover .casa-forma,.casa:focus-visible .casa-forma{transform:translateY(-4px)}
+  .casa:focus-visible{z-index:3}
+  .base{position:relative;z-index:2;background:var(--naranja);color:var(--violeta);padding:16px}
+  .base-trayectoria{font-family:var(--titulos);font-weight:500;font-size:25px;line-height:1.1;letter-spacing:-.015em;text-wrap:balance}
+  .base-direccion{margin-top:4px;font-size:16px;line-height:1.4}
+  .remate{position:relative;z-index:2;height:8px;background:var(--rojo)}
+
+  @media (prefers-reduced-motion:no-preference){
+    .casas{animation:recorte .68s linear backwards}
+    .casa{animation:subir .5s cubic-bezier(.16,1,.3,1) backwards}
+    .casa-2{animation-delay:80ms}
+    .casa-3{animation-delay:160ms}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .casa-forma,.boton,.flotante{transition:none}
+    .casa:hover .casa-forma,.casa:focus-visible .casa-forma{transform:none}
+  }
+  @keyframes recorte{from,to{clip-path:inset(-12px -12px 0 -12px)}}
+  @keyframes subir{from{transform:translateY(100%)}to{transform:translateY(0)}}
+
+  /* Secciones */
+  .seccion-busqueda{padding-top:64px;padding-bottom:64px;border-top:1px solid var(--filete)}
+  .filas{margin-top:24px;border-top:1px solid var(--filete)}
+  .fila{font-family:var(--titulos);font-weight:500;font-size:20px;line-height:1.1;padding-top:16px;padding-bottom:16px;border-bottom:1px solid var(--filete)}
+  .par-enlaces{display:flex;flex-wrap:wrap;column-gap:24px;margin-top:12px}
+  .publicar{background:var(--alterno);padding-top:48px;padding-bottom:48px}
+  .oficina{padding-top:80px;padding-bottom:80px}
+  .horario{margin-top:24px;padding-top:16px;padding-bottom:16px;border-top:1px solid var(--filete);border-bottom:1px solid var(--filete);font-size:15px}
+  .nota{margin-top:16px;font-size:15px;color:var(--secundario);max-width:34rem}
+  .mapa{display:block;width:100%;height:260px;border:0;background:var(--alterno)}
+  .mapa-bloque{margin-top:24px}
+  .contacto{background:var(--violeta);color:var(--fondo);padding-top:64px;padding-bottom:64px}
+  .contacto .h2{color:var(--fondo)}
+  .contacto .parrafo{color:var(--fondo)}
+  .contacto .boton{border-color:var(--fondo)}
+  .contacto-lista{display:flex;flex-direction:column;align-items:flex-start;margin-top:20px}
+  .contacto-lista a{display:inline-flex;flex-wrap:wrap;align-items:center;min-height:44px;max-width:100%;color:var(--fondo);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px;overflow-wrap:anywhere}
+  .correo{font-size:15px}
+  .pie{padding-top:32px;padding-bottom:96px;font-size:15px;color:var(--secundario)}
+  .pie .nombre{margin-bottom:8px}
+  .pie a{display:inline-flex;flex-wrap:wrap;align-items:center;min-height:44px;color:var(--texto);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px;overflow-wrap:anywhere}
+  .pie-horario{max-width:34rem}
+
+  /* WhatsApp flotante */
+  .flotante{position:fixed;right:16px;bottom:16px;z-index:50;width:56px;height:56px;display:flex;align-items:center;justify-content:center;background:var(--rojo);color:var(--fondo);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .2s,visibility .2s}
+  .flotante.visible{opacity:1;visibility:visible;pointer-events:auto}
+
+  @media (min-width:768px){
+    .wrap{padding-left:40px;padding-right:40px}
+    .ancho{margin-right:0}
+    .cabecera{padding-top:24px;padding-bottom:24px}
+    .hero{padding-top:64px;padding-bottom:72px}
+    .hero-grid{grid-template-columns:minmax(0,5fr) minmax(0,7fr);grid-template-areas:"titulo pieza" "accion pieza";grid-template-rows:auto auto;column-gap:56px;row-gap:32px;align-content:end}
+    .hero-titulo{align-self:end}
+    .hero-accion{align-self:start}
+    .h1{font-size:49px}
+    .casa-1{--alto:280px}
+    .casa-2{--alto:340px}
+    .casa-3{--alto:244px}
+    .casa-forma{padding:16px 16px 20px}
+    .base{padding:16px}
+    .dos{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:56px;align-items:start}
+    .seccion-busqueda{padding-top:96px;padding-bottom:96px}
+    .dos .filas{margin-top:0}
+    .oficina{padding-top:112px;padding-bottom:112px}
+    .mapa-bloque{margin-top:0}
+    .mapa{height:420px}
+    .publicar{padding-top:64px;padding-bottom:64px}
+    .contacto{padding-top:96px;padding-bottom:96px}
+  }
+</style>
+</head>
+<body class="pagina">
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+
+<div id="inicio">
+  <header class="cabecera">
+    <div class="wrap">
+      <p class="nombre">Daniel Miraballe &amp; Asociados</p>
+    </div>
+  </header>
+
+  <section class="hero" aria-labelledby="titular">
+    <div class="wrap hero-grid">
+      <div class="hero-titulo">
+        <h1 id="titular" class="h1">Inmobiliaria en Maldonado: venta y alquiler</h1>
+      </div>
+
+      <div class="pieza ancho">
+        <nav class="casas" aria-label="Propiedades en venta, en alquiler y para publicar">
+          <a class="casa casa-1" href="https://inmobiliariadanielmiraballe.com/s/venta">
+            <span class="casa-forma">
+              <span class="casa-rotulo">Venta</span>
+              <span class="casa-flecha" aria-hidden="true">→</span>
+            </span>
+          </a>
+          <a class="casa casa-2" href="https://inmobiliariadanielmiraballe.com/s/alquiler">
+            <span class="casa-forma">
+              <span class="casa-rotulo">Alquiler</span>
+              <span class="casa-flecha" aria-hidden="true">→</span>
+            </span>
+          </a>
+          <a class="casa casa-3" href="#publicar">
+            <span class="casa-forma">
+              <span class="casa-rotulo">Publicá<br>la tuya</span>
+              <span class="casa-flecha" aria-hidden="true">→</span>
+            </span>
+          </a>
+        </nav>
+        <div class="base">
+          <p class="base-trayectoria num">Más de 30 años en el mercado</p>
+          <p class="base-direccion num">Florida 840, Maldonado</p>
+        </div>
+        <div class="remate" aria-hidden="true"></div>
+      </div>
+
+      <div class="hero-accion">
+        <a class="boton" href="https://wa.me/59899811591?text=Hola%2C%20quiero%20hacer%20una%20consulta%20sobre%20venta%20o%20alquiler." target="_blank" rel="noopener">Escribinos por WhatsApp</a>
+      </div>
+    </div>
+  </section>
+</div>
+
+<main id="contenido">
+  <section class="seccion-busqueda" aria-labelledby="buscar">
+    <div class="wrap dos">
+      <h2 id="buscar" class="h2">¿Qué estás buscando?</h2>
+      <div>
+        <ul class="filas">
+          <li class="fila">Apartamentos</li>
+          <li class="fila">Casas</li>
+          <li class="fila">Locales</li>
+          <li class="fila">Terrenos</li>
+          <li class="fila">Chacras</li>
+        </ul>
+        <p class="par-enlaces">
+          <a class="enlace" href="https://inmobiliariadanielmiraballe.com/s/venta">Ver en venta</a>
+          <a class="enlace" href="https://inmobiliariadanielmiraballe.com/s/alquiler">Ver en alquiler</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="publicar" class="publicar" aria-labelledby="publicar-titulo">
+    <div class="wrap dos">
+      <h2 id="publicar-titulo" class="h2">¿Querés vender o alquilar tu propiedad?</h2>
+      <div>
+        <p class="parrafo">Contanos qué tenés y en qué zona está, y publicala con nosotros.</p>
+        <p style="margin-top:20px">
+          <a class="boton" data-oculta-flotante href="https://wa.me/59899811591?text=Hola%2C%20tengo%20una%20propiedad%20y%20quiero%20publicarla%20para%20venta%20o%20alquiler." target="_blank" rel="noopener">Ofrecer mi propiedad</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="oficina" aria-labelledby="oficina-titulo">
+    <div class="wrap dos">
+      <div>
+        <h2 id="oficina-titulo" class="h2 num">Estamos en Florida 840</h2>
+        <p class="parrafo">Oficina a la calle en Maldonado, con más de 30 años en el mercado. Si buscás, tenés algo para publicar o querés consultar por una propiedad, escribinos o pasá.</p>
+        <div class="horario num">
+          <p>Lunes a viernes, de 15 a 18</p>
+          <p>Sábado y domingo, cerrado</p>
+        </div>
+        <p class="nota">Antes de venir, <a class="enlace-texto" href="https://wa.me/59899811591?text=Hola%2C%20quiero%20confirmar%20el%20horario%20para%20pasar%20por%20la%20oficina." target="_blank" rel="noopener">confirmá el horario por WhatsApp</a>.</p>
+      </div>
+      <div class="mapa-bloque">
+        <div class="ancho" data-oculta-flotante>
+          <iframe class="mapa" title="Mapa de Florida 840, Maldonado" src="https://www.google.com/maps?q=Florida%20840%2C%2020000%20Maldonado%2C%20Uruguay&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <p style="margin-top:8px">
+          <a class="enlace" href="https://www.google.com/maps/dir/?api=1&amp;destination=Florida%20840%2C%2020000%20Maldonado%2C%20Uruguay" target="_blank" rel="noopener">Cómo llegar</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section data-oculta-flotante class="contacto" aria-labelledby="contacto-titulo">
+    <div class="wrap dos">
+      <h2 id="contacto-titulo" class="h2">Contanos qué necesitás</h2>
+      <div>
+        <p class="parrafo" style="margin-top:16px">Comprar, alquilar o publicar: empezá con un mensaje.</p>
+        <p style="margin-top:20px">
+          <a class="boton" data-oculta-flotante href="https://wa.me/59899811591?text=Hola%2C%20les%20escribo%20desde%20la%20web%20para%20hacer%20una%20consulta." target="_blank" rel="noopener">Escribinos por WhatsApp</a>
+        </p>
+        <div class="contacto-lista num">
+          <a href="tel:+59899811591">o llamá al 099 811 591</a>
+          <a href="tel:+59842225942">Fijo 4222 5942</a>
+          <a class="correo" style="margin-right:-68px" href="mailto:contacto@inmobiliariadanielmiraballe.com">contacto@<wbr>inmobiliariadanielmiraballe.com</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="pie" data-oculta-flotante>
+  <div class="wrap">
+    <p class="nombre">Daniel Miraballe &amp; Asociados</p>
+    <p class="num">Florida 840, Maldonado</p>
+    <p class="num"><a href="tel:+59899811591">099 811 591</a></p>
+    <p class="pie-horario num">Lunes a viernes, de 15 a 18. Confirmá el horario por WhatsApp.</p>
+    <p><a href="https://www.instagram.com/inmobiliaria_daniel_miraballe/" target="_blank" rel="noopener" style="display:inline-block;margin-right:-68px">Instagram<br>@inmobiliaria_daniel_miraballe</a></p>
+  </div>
+</footer>
+
+<a id="flotante" class="flotante" href="https://wa.me/59899811591?text=Hola%2C%20quiero%20hacer%20una%20consulta%20sobre%20venta%20o%20alquiler." target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp">
+  <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89a11.82 11.82 0 0 0-3.48-8.41Z"/></svg>
+</a>
+
+<script>
+(function(){
+  var boton = document.getElementById('flotante');
+  if (!('IntersectionObserver' in window)) return;
+  var zonas = [document.getElementById('inicio')].concat([].slice.call(document.querySelectorAll('[data-oculta-flotante]')));
+  var enPantalla = new Set();
+  var observador = new IntersectionObserver(function(entradas){
+    entradas.forEach(function(e){
+      if (e.isIntersecting) enPantalla.add(e.target); else enPantalla.delete(e.target);
+    });
+    boton.classList.toggle('visible', enPantalla.size === 0);
+  });
+  zonas.forEach(function(z){ observador.observe(z); });
+})();
+</script>
+</body>
+</html>
